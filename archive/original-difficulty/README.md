@@ -6,8 +6,8 @@ easier puzzles and to printing each day's own solutions:
 
 - 2026-10-28 through 2026-12-08 had already been generated when the
   switch was made.
-- 2026-12-09 through 2027-01-01 were added by the monthly workflow on
-  2026-11-01, which still ran the old settings on `main`.
+- 2026-12-09 through 2027-02-02 were added by the monthly workflow on
+  2026-11-01 and 2026-12-01, which still ran the old settings on `main`.
 
 They were replaced before publication and are not used in the paper.
 
